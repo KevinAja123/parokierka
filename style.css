@@ -297,3 +297,13 @@ section.romo-page { padding-bottom: var(--s9); }
 .romo-card { text-align: center; }
 .romo-grid .romo-card:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: 300px; max-width: 100%; }
 @media (max-width: 879px) { .romo-grid .romo-card:last-child:nth-child(odd) { width: calc(50% - var(--s2)); } }
+
+/* Layar lebar: foto hero tidak menempel ke tepi kanan, memudar di kedua sisi agar komposisi seimbang */
+@media (min-width: 1360px) {
+  .hero-photo {
+    right: calc((100% - 1360px) / 2);
+    width: 843px;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 38%, #000 90%, transparent 100%);
+            mask-image: linear-gradient(to right, transparent 0, #000 38%, #000 90%, transparent 100%);
+  }
+}
