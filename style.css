@@ -328,3 +328,12 @@ section.romo-page { padding-bottom: var(--s9); }
 .sch-group { align-content: start; }
 .romo-page .page-title, .romo-page .intro { text-align: center; margin-inline: auto; }
 .sch-row dd .t { text-align: right; }
+
+/* Jadwal: Mingguan kiri, Harian kanan, Pengakuan Dosa di tengah bawah */
+@media (min-width: 880px) {
+  .sch { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--s7) var(--s9); border-top: 2px solid var(--text); }
+  .sch-group { grid-template-columns: 1fr; gap: var(--s4); padding: var(--s6) 0 0; border-bottom: 0; align-content: start; }
+  .sch-group:nth-child(3) { grid-column: 1 / -1; justify-self: center; width: calc(50% - var(--s9) / 2); border-top: 1px solid var(--line); padding-top: var(--s6); }
+  .sch-row { grid-template-columns: 1fr auto; }
+  .sch-row dd { justify-content: flex-end; }
+}
