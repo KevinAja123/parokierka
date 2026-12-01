@@ -311,3 +311,20 @@ section.romo-page { padding-bottom: var(--s9); }
 .sch-row dd .t { min-width: 5.5ch; }
 @media (min-width: 880px) { .sch-group .sch-row dd { gap: var(--s2) var(--s6); } }
 @media (max-width: 879px) { .sch-row dd { margin-left: auto; justify-content: flex-end; gap: var(--s2) var(--s4); } }
+
+/* Layar lebar: tiga kolom jadwal; rekening berdampingan dengan QRIS */
+@media (min-width: 1100px) {
+  .sch { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s8); border-top: 2px solid var(--text); }
+  .sch-group { grid-template-columns: 1fr; gap: var(--s4); padding: var(--s6) 0 0; border-bottom: 0; }
+  .sch-row { grid-template-columns: 1fr auto; }
+  .sch-row dd { justify-content: flex-end; }
+  .kol-grid { grid-template-columns: 1.5fr 1fr; gap: var(--s8); }
+  .kol-banks { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s7); align-items: start; }
+  .bank, .bank:first-child { border-top: 2px solid var(--text); }
+  .bank .sch-row { grid-template-columns: 1fr auto; }
+  .kol-qris { border-top: 2px solid var(--text); padding-top: var(--s5); }
+  .kol-qris img { max-width: 640px; }
+}
+.sch-group { align-content: start; }
+.romo-page .page-title, .romo-page .intro { text-align: center; margin-inline: auto; }
+.sch-row dd .t { text-align: right; }
