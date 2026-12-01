@@ -301,3 +301,13 @@ section.romo-page { padding-bottom: var(--s9); }
 /* Isi selebar layar (pres), margin tipis kiri-kanan; foto hero menempel ke tepi kanan */
 :root { --gutter: clamp(24px, 4vw, 72px); }
 .wrap { width: min(100% - 2 * var(--gutter), 1800px); }
+
+/* Jadwal: baris selebar kolom, pembatas sejajar, jam rata kolom */
+@media (min-width: 880px) {
+  .sch-group { grid-template-columns: 280px 1fr; align-items: start; }
+  .sch-rows { max-width: none; }
+  .sch-row { grid-template-columns: 220px 1fr; align-items: baseline; }
+}
+.sch-row dd .t { min-width: 5.5ch; }
+@media (min-width: 880px) { .sch-group .sch-row dd { gap: var(--s2) var(--s6); } }
+@media (max-width: 879px) { .sch-row dd { margin-left: auto; justify-content: flex-end; gap: var(--s2) var(--s4); } }
